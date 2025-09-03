@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Aetheria</title>
+  <style>
+    /* General Styles */
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      line-height: 1.6;
+      color: #f0f0f0;
+      background: linear-gradient(135deg, #0f0f1f, #1a1a2e);
+    }
+
+    h1, h2 {
+      color: #00d4ff;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin-bottom: 15px;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      background: #1a1a2e;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.5);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #00d4ff;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s, border-bottom 0.3s;
+      padding-bottom: 4px;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      color: #00d4ff;
+      border-bottom: 2px solid #00d4ff;
+    }
+
+    /* Container */
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 0;
+    }
+
+    /* Section */
+    .about-section {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 40px;
+      margin-bottom: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .about-section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 25px rgba(0, 212, 255, 0.5);
+    }
+
+    /* Headings */
+    .section-title {
+      font-size: 28px;
+      margin-bottom: 15px;
+      position: relative;
+    }
+
+    .section-title::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 3px;
+      background: #00d4ff;
+      margin-top: 8px;
+      border-radius: 5px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav ul {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+      }
+
+      nav ul li {
+        margin: 10px 0;
+      }
+
+      .about-section {
+        padding: 20px;
+      }
+
+      .section-title {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Aetheria</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- About Page Content -->
+  <div class="container">
+    <h1>🌌 About Aetheria</h1>
+    <p>At <strong>Aetheria</strong>, we believe in accessible, innovative, and future-ready learning experiences that adapt to your schedule and style. Our mission is to empower individuals worldwide through transformative education and unlock their true potential.</p>
+
+    <div class="about-section">
+      <h2 class="section-title">🌍 Our Vision</h2>
+      <p>We envision a world where learning knows no boundaries—accessible to everyone, regardless of location, background, or circumstances. At Aetheria, we aim to break barriers and make education an inclusive journey for all.</p>
+    </div>
+
+    <div class="about-section">
+      <h2 class="section-title">🏆 A Commitment to Excellence</h2>
+      <p>Excellence is at the heart of Aetheria. We work closely with industry experts and educators to design courses that are practical, relevant, and high-quality—ensuring learners gain up-to-date knowledge and real-world skills.</p>
+    </div>
+
+    <div class="about-section">
+      <h2 class="section-title">🚀 Empowering Learners</h2>
+      <p>Education is transformative. Aetheria provides an environment where learners can pursue passions, advance careers, acquire new skills, and grow with confidence in a supportive community.</p>
+    </div>
+
+    <div class="about-section">
+      <h2 class="section-title">💡 Innovation in Learning</h2>
+      <p>We embrace technology-driven learning through interactive modules, live sessions, and AI-powered tools—offering a cutting-edge experience that’s engaging, personalized, and effective.</p>
+    </div>
+
+    <div class="about-section">
+      <h2 class="section-title">🤝 Community-Centric Approach</h2>
+      <p>Aetheria is not just about courses—it’s a vibrant community. We encourage collaboration, knowledge-sharing, and growth together, making learning a collective journey.</p>
+    </div>
+
+    <div class="about-section">
+      <h2 class="section-title">🌈 Diversity & Inclusion</h2>
+      <p>We celebrate diverse perspectives, cultures, and ideas. Our wide range of courses caters to learners of all skill levels, ensuring everyone finds a path that resonates with them.</p>
+    </div>
+
+    <div class="about-section">
+      <h2 class="section-title">🔄 Continuous Growth</h2>
+      <p>At Aetheria, we never stop evolving. We actively listen to feedback from learners and continuously enhance our platform to stay dynamic, responsive, and future-ready.</p>
+    </div>
+
+    <p style="margin-top:30px; text-align:center; font-weight:bold; color:#00d4ff;">
+      ✨ Thank you for being a part of Aetheria. Together, let’s embark on a journey of lifelong learning and growth.
+    </p>
+  </div>
+</body>
+</html>
